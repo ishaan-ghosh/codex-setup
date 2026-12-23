@@ -1,5 +1,7 @@
 # codex-setup
 
+> **This setup has moved to [agent-workflows](https://github.com/ishaan-ghosh/agent-workflows).** Install or update from its [latest release](https://github.com/ishaan-ghosh/agent-workflows/releases/latest). This repository is kept for its history and is no longer updated.
+
 Reproducible Codex CLI setup for macOS Apple Silicon, Ubuntu 24.04 AMD64, and
 CachyOS/Arch AMD64. It provides pinned tooling, portable guidance, specialized
 agents, reusable engineering workflows, safe profiles, memories, and an
